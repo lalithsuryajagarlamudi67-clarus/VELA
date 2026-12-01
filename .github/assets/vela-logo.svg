@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+  <title id="title">VELA</title>
+  <defs>
+    <linearGradient id="vela" x1="20" y1="12" x2="102" y2="116" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#b9f4e3"/>
+      <stop offset="1" stop-color="#60bfa9"/>
+    </linearGradient>
+  </defs>
+  <rect width="128" height="128" rx="30" fill="#14211f"/>
+  <path d="M25 29h18l21 54 21-54h18L72 101H56L25 29Z" fill="url(#vela)"/>
+</svg>
